@@ -1,7 +1,8 @@
 import { Piece } from '../../Objects/Piece';
 import { Rule } from '../../ChineseChess/Rule/Rule'
 import { InitGame } from '../../ChineseChess/InitGame/init';
-
+// import {Observable} from 'rxjs/Observable';
+// import {EventEmitter} from '@angular/core';
 
 export class Agent {
     team: number;
@@ -12,6 +13,7 @@ export class Agent {
     oppoAgent: Agent;
     // myPiecesDic: {}; // {name -> pos}
     boardState: {}; // {posStr->[name, isMyPiece]}
+    // moved: EventEmitter<number> = new EventEmitter();
 
 
     constructor(team: number, myPieces = undefined) {
@@ -75,27 +77,22 @@ export class Agent {
         var computeResult = this.comptuteNextMove();
         var piece = computeResult[0];
         var toPos = computeResult[1];
-        this.movePieceTo(piece, toPos)
+        this.movePieceTo(piece, toPos);
     };
 
     // TO BE IMPLEMENTED BY CHILD CLASS
     // return: [piece, toPos]
     comptuteNextMove() { alert("YOU SHOULD NOT CALL THIS!") }
 
-    // return a copy of an agent
-    copy() {
+    getPieceByName(name) {
+        return this.myPieces.filter(x => x.name == name)[0];
+    }
 
+    copy() {
         var copy_mypieces = [];
         for (var i in this.myPieces) {
             copy_mypieces.push(this.myPieces[i].copy());
         }
         return new Agent(this.team, copy_mypieces);
     }
-
-    getPieceByName(name) {
-        return this.myPieces.filter(x => x.name == name)[0];
-    }
-
-
-
 }
