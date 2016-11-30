@@ -6,6 +6,7 @@ import { Evaluation } from '../_Param/Evaluation'
 export class EvalFnAgent extends Agent {
 
     DEPTH = 2;
+    strategy = 2;
     // private method of computing next move
     // return [piece, toPos];
     comptuteNextMove() {
