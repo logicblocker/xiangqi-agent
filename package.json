@@ -1,5 +1,5 @@
 {
-  "name": "ChineseChessAi",
+  "name": "xiangqi-agent",
   "version": "1.0.0",
   "description": "AI Agent for Chinese Chess - Stanford CS 221 Projects",
   "main": "gulpfile.js",
@@ -16,7 +16,7 @@
   "engines": {
     "node": ">= 5.4.1 < 6"
   },
-  "author": "Vlado Tešanović",
+  "author": "logicblocker <saint.seiya.0223@gmail.com>",
   "license": "MIT",
   "dependencies": {
     "@angular/common": "2.2.3",

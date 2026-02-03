@@ -5,7 +5,7 @@ import { TDLearner } from '../TDLearner/TDLearner'
 import { TDLearnerTrained } from '../TDLearner/TDLearnerTrained'
 import { MCTS } from '../MCTS/MCTS'
 import { Reorder } from '../Reorder/Reorder'
-import { Rule } from '../../ChineseChess/Rule/Rule'
+import { Rule } from '../../xiangqi/Rule/Rule'
 
 export class State {
     redAgent: Agent;

@@ -1,5 +1,5 @@
 import { Agent } from '../Agent/Agent'
-import { Rule } from '../../ChineseChess/Rule/Rule'
+import { Rule } from '../../xiangqi/Rule/Rule'
 
 export class State {
     redAgent: Agent;

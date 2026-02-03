@@ -1,12 +1,12 @@
-# ChineseChessAI
-AI Agent for Chinese Chess - CS 221 Project
+# xiangqi-agent
+AI Agent for Chinese Chess (Xiangqi) - CS 221 Project
 
-- Li Deng | 2016 Autumn 
+- logicblocker <saint.seiya.0223@gmail.com> | 2016 Autumn 
 - Stanford CS 221 Artificial Intelligence
 <br> <br>
 
 <div style="text-align: center">
-<img src="https://raw.githubusercontent.com/dengl11/ChineseChessAI/master/public/resource/img/overview.png"  style="width: 500px;"/>
+<img src="https://raw.githubusercontent.com/logicblocker/xiangqi-agent/master/public/resource/img/overview.png"  style="width: 500px;"/>
 </div>
 
 <br>
@@ -14,8 +14,8 @@ AI Agent for Chinese Chess - CS 221 Project
 ## Install
 ```bash
 # clone
-https://github.com/dengl11/ChineseChessAI.git 
-cd ChineseChessAI 
+git clone https://github.com/logicblocker/xiangqi-agent.git
+cd xiangqi-agent 
 
 # Install dependencies
 npm install
@@ -33,14 +33,14 @@ Open your browser, go to `http://localhost:3000/` and you should be good to go
 <br><br>
 ## Live Performance Analysis
 <div style="text-align: center">
-<img src="https://raw.githubusercontent.com/dengl11/ChineseChessAI/master/docs/resource/img/learn.png"  style="width: 500px;"/>
-<img src="https://raw.githubusercontent.com/dengl11/ChineseChessAI/master/docs/resource/img/effenciency.png"  style="width: 500px;"/>
+<img src="https://raw.githubusercontent.com/logicblocker/xiangqi-agent/master/docs/resource/img/learn.png"  style="width: 500px;"/>
+<img src="https://raw.githubusercontent.com/logicblocker/xiangqi-agent/master/docs/resource/img/effenciency.png"  style="width: 500px;"/>
 </div>
 
 <br><br>
 ## Demo
 <div style="text-align: center">
-<img src="https://raw.githubusercontent.com/dengl11/ChineseChessAI/master/docs/resource/img/game.gif"  style="width: 600px;"/>
+<img src="https://raw.githubusercontent.com/logicblocker/xiangqi-agent/master/docs/resource/img/game.gif"  style="width: 600px;"/>
 </div>
 
 --------------

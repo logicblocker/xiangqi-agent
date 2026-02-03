@@ -4,7 +4,7 @@ import { Piece } from '../Objects/Piece';
 import { DummyPiece } from '../Objects/DummyPiece';
 import { Draggable } from '../directive/draggable';
 
-import { Rule } from '../ChineseChess/Rule/Rule';
+import { Rule } from '../xiangqi/Rule/Rule';
 import { State } from '../Strategy/State/State';
 import { GreedyAgent } from '../Strategy/Greedy/GreedyAgent';
 import { EvalFnAgent } from '../Strategy/EvalFn/EvaluationFn';
