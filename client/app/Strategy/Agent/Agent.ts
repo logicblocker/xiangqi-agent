@@ -1,6 +1,6 @@
 import { Piece } from '../../Objects/Piece';
-import { Rule } from '../../ChineseChess/Rule/Rule'
-import { InitGame } from '../../ChineseChess/InitGame/init';
+import { Rule } from '../../xiangqi/Rule/Rule'
+import { InitGame } from '../../xiangqi/InitGame/init';
 
 export class Agent {
     team: number;

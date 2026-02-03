@@ -1,6 +1,6 @@
 import { Piece } from '../../Objects/Piece';
-import { Rule } from '../../ChineseChess/Rule/Rule'
-import { InitGame } from '../../ChineseChess/InitGame/init';
+import { Rule } from '../../xiangqi/Rule/Rule'
+import { InitGame } from '../../xiangqi/InitGame/init';
 import { GreedyAgent } from '../Greedy/GreedyAgent'
 import { ABPruning } from '../ABPruning/ABPruning'
 import { Evaluation } from '../_Param/Evaluation'
